@@ -1,5 +1,7 @@
 # Landing Page
 
+This extension is abandoned and will not be updated for Flarum 2.x.
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-landing-page.svg)](https://packagist.org/packages/datlechin/flarum-landing-page) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-landing-page.svg)](https://packagist.org/packages/datlechin/flarum-landing-page)
 
 A [Flarum](http://flarum.org) extension. Allows to create a customizable landing page that non-logged in users will see.
